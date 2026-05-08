@@ -69,20 +69,8 @@ This project demonstrates real-world backend development concepts including **JW
 ---
 
 ## 📂 Project Structure
-APID01
-│
-├── Controllers
-│ ├── AuthController
-│ ├── StudentController
-│ └── DepartmentController
-│
-├── DTOs
-├── Models
-├── Repositories
-├── Services
-├── Configurations
-├── Middlewares
-└── CustomValidation
+<img width="191" height="259" alt="image" src="https://github.com/user-attachments/assets/556e7396-2022-460e-9f2a-24de60e80320" />
+
 
 ---
 
