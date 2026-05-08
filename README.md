@@ -69,3 +69,29 @@ This project demonstrates real-world backend development concepts including **JW
 ---
 
 ## 📂 Project Structure
+APID01
+│
+├── Controllers
+│ ├── AuthController
+│ ├── StudentController
+│ └── DepartmentController
+│
+├── DTOs
+├── Models
+├── Repositories
+├── Services
+├── Configurations
+├── Middlewares
+└── CustomValidation
+
+---
+
+## 🎯 Purpose of the Project
+
+This project was built to practice and demonstrate:
+- Secure API design
+- Authentication & Authorization flow
+- Clean architecture principles
+- Real-world backend development patterns
+
+
